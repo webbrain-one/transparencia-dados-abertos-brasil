@@ -1,0 +1,23 @@
+{
+  "profile": "data-package",
+  "resources": [
+    {
+      "name": "radar-csv",
+      "path": "https://radar.tce.mt.gov.br/extensions/atricon2/atricon2.html",
+      "profile": "data-resource",
+      "format": "csv",
+      "mimetype": "text/csv",
+      "description": "Arquivo CSV baixável do painel com URLs e avaliações dos portais."
+    }
+  ],
+  "name": "atricon-radar-transparencia",
+  "title": "Radar Nacional da Transparência Pública",
+  "description": "Dados do Programa Nacional de Transparência Pública (PNTP) pela Atricon. Contém avaliações e URLs de milhares de portais de transparência no Brasil.",
+  "homepage": "https://radar.tce.mt.gov.br/extensions/atricon2/atricon2.html",
+  "contributors": [
+    {
+      "title": "Atricon",
+      "role": "author"
+    }
+  ]
+}
